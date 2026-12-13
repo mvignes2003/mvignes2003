@@ -73,10 +73,6 @@
 ### 🚀 Featured Projects
 
 - 🖥️ **[NodePilot RMM](https://github.com/mvignes2003/nodepilot-rmm)** — Centralized remote monitoring console for machine clusters with Wake/Restart/Shutdown actions, remote screenshots, PowerShell agent packaging, and real-time WebSocket telemetry (`Laravel 13`, `Laravel Reverb`, `Sanctum`, `Node.js WS`, `Tailwind CSS`).
-- 🏢 **BIT Inventura ERP *(Institutional Production Systems)***
-  - **Inventory Management:** Multi-stage procurement forms, form enhancements, interactive Yajra DataTables, and automated PDF/Excel MIS reports (Bill Passing, Budget & Apex tracking).
-  - **Asset Management:** Filament-based portal for institutional asset tracking, management forms, enhancements, and administrative workflows.
-  - **HRMS:** Filament-based staff management covering performance management, increment processing, leave management, attendance handling, and reports.
 - 📝 **[Vignesh's MindSpace](https://mvignes2003.github.io/blog/)** — Technical engineering notes on Linux, Docker, Laravel, and DevOps learning.
 
 ---
