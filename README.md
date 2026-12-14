@@ -70,9 +70,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-- 🖥️ **[NodePilot RMM](https://github.com/mvignes2003/nodepilot-rmm)** — Centralized remote monitoring console for machine clusters with Wake/Restart/Shutdown actions, remote screenshots, PowerShell agent packaging, and real-time WebSocket telemetry (`Laravel 13`, `Laravel Reverb`, `Sanctum`, `Node.js WS`, `Tailwind CSS`).
 - 📝 **[Vignesh's MindSpace](https://mvignes2003.github.io/blog/)** — Technical engineering notes on Linux, Docker, Laravel, and DevOps learning.
 
 ---
