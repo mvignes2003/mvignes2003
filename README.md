@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Vignesh+M+%F0%9F%91%8B;Software+Developer+%7C+PHP+%26+Laravel;Linux%2C+Docker%2C+AWS+%26+Grafana" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Vignesh+M+%F0%9F%91%8B;Software+Developer;PHP+%26+Laravel+Developer;Deployment+%26+Cloud+Enthusiast" alt="Typing SVG" />
 </a>
 
 <p>
@@ -38,6 +38,12 @@
 
 ---
 
+### 🚀 Featured Project
+
+- **[NodePilot RMM](https://github.com/mvignes2003/nodepilot-rmm)** — Centralized remote monitoring console for machine clusters with Wake/Restart/Shutdown actions, remote screenshots, PowerShell agent packaging, and real-time WebSocket telemetry (`Laravel 13`, `Laravel Reverb`, `Sanctum`, `Node.js WS`, `Tailwind CSS`).
+
+---
+
 ### 🧰 Tech Stack & Tools
 
 **Backend & BI**
@@ -69,6 +75,8 @@
 </p>
 
 ---
+
+### ✍️ Writing & Notes
 
 - 📝 **[Vignesh's MindSpace](https://mvignes2003.github.io/blog/)** — Technical engineering notes on Linux, Docker, Laravel, and DevOps learning.
 
